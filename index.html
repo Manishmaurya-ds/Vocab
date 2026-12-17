@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>200 Days of Vocabulary · Observer</title>
+<meta name="description" content="Daily vocabulary for Defence, SSC, Bank and UPSC aspirants: words, quizzes, leaderboard and streaks.">
+<meta name="theme-color" content="#FBF7EF">
+<meta property="og:title" content="200 Days of Vocabulary">
+<meta property="og:description" content="Learn daily. Take the quiz. Climb the leaderboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23A3472F'/><text x='32' y='44' font-size='34' text-anchor='middle' font-family='Georgia' fill='%23FBF7EF' font-style='italic'>V</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  (function(){try{var t=localStorage.getItem("v200_theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+  document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+</script>
+</head>
+<body>
+<div class="grain"></div>
+<header class="top"><div class="topin">
+  <a href="#/" class="brand"><span class="logo">V</span><span class="bt"><b>200 Days</b> <i>of</i> Vocabulary</span></a>
+  <nav class="nav">
+    <a href="#/" data-r="home">Home</a>
+    <a href="#/leaderboard" data-r="leaderboard">Leaderboard</a>
+    <a href="#/streaks" data-r="streaks">Streaks</a>
+    <a href="#/reviews" data-r="reviews">Reviews</a>
+  </nav>
+  <button class="theme" id="theme" aria-label="Switch light or dark mode"><span class="sun">☀</span><span class="moon">☾</span></button></div>
+</header>
+<main id="app" class="app"></main>
+<nav class="tabbar">
+  <a href="#/" data-r="home"><span>⌂</span>Home</a>
+  <a href="#/leaderboard" data-r="leaderboard"><span>🏆</span>Board</a>
+  <a href="#/streaks" data-r="streaks"><span>🔥</span>Streaks</a>
+  <a href="#/reviews" data-r="reviews"><span>✍</span>Review</a>
+</nav>
+<div class="side-note">With regards.. <b>Observer</b></div>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast"></div>
+<script src="config.js"></script>
+<script src="data/days.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
